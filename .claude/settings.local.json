@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(/usr/libexec/java_home)",
+      "Bash(brew --version)",
+      "Read(//Library/Java/JavaVirtualMachines/**)",
+      "Read(//Users/hloughrey/Library/Java/**)",
+      "Bash(brew install *)",
+      "Read(//Users/hloughrey/.vscode/**)"
+    ]
+  }
+}
