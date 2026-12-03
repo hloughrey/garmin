@@ -1,3 +1,10 @@
 <drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
     <bitmap id="LauncherIcon" filename="launcher_icon.svg" dithering="none" />
+
+    <!-- Material Symbols (Apache 2.0), see icons/NOTICE.txt -->
+    <bitmap id="IconHeart"     filename="icons/heart.svg"      dithering="none" />
+    <bitmap id="IconSun"       filename="icons/sun.svg"        dithering="none" />
+    <bitmap id="IconArrowUp"   filename="icons/arrow_up.svg"   dithering="none" />
+    <bitmap id="IconArrowDown" filename="icons/arrow_down.svg" dithering="none" />
+    <bitmap id="IconBattery"   filename="icons/battery.svg"    dithering="none" />
 </drawables>
