@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/hloughrey/Documents/code/personal/garmin/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminApp.mc" id="1" lineNum="31" parent="globals" pc="268435457" symbol="getApp"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminApp.mc" id="1" lineNum="32" parent="globals" pc="268435467" symbol="getApp"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminBackground.mc" id="2" lineNum="6" parent="globals/Background" pc="268435478" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="3" lineNum="7" parent="globals/garminView" pc="268435490" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="3" lineNum="9" parent="globals/garminView" pc="268435501" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/./bin/gen/006-B4565-00/source/Rez.mcgen" id="4" lineNum="7" parent="globals/Rez" pc="268435514" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminApp.mc" id="5" lineNum="5" parent="globals/garminApp" pc="268435534" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminBackground.mc" id="6" lineNum="8" parent="globals/Background" pc="268435546" symbol="initialize"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminBackground.mc" id="6" lineNum="9" parent="globals/Background" pc="268435549" symbol="initialize"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminBackground.mc" id="6" lineNum="13" parent="globals/Background" pc="268435567" symbol="initialize"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminBackground.mc" id="7" lineNum="16" parent="globals/Background" pc="268435584" symbol="draw"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminBackground.mc" id="7" lineNum="18" parent="globals/Background" pc="268435586" symbol="draw"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminBackground.mc" id="7" lineNum="19" parent="globals/Background" pc="268435617" symbol="draw"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="8" lineNum="71" parent="globals/garminView" pc="268435626" symbol="&lt;globals/garminView/&lt;&gt;drawNote&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="8" lineNum="72" parent="globals/garminView" pc="268435628" symbol="&lt;globals/garminView/&lt;&gt;drawNote&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="8" lineNum="73" parent="globals/garminView" pc="268435645" symbol="&lt;globals/garminView/&lt;&gt;drawNote&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="36" parent="globals/garminView" pc="268435666" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="37" parent="globals/garminView" pc="268435669" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="38" parent="globals/garminView" pc="268435672" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="40" parent="globals/garminView" pc="268435675" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="41" parent="globals/garminView" pc="268435722" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="42" parent="globals/garminView" pc="268435726" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="45" parent="globals/garminView" pc="268435738" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="46" parent="globals/garminView" pc="268435755" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="48" parent="globals/garminView" pc="268435780" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="49" parent="globals/garminView" pc="268435786" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="50" parent="globals/garminView" pc="268435815" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="53" parent="globals/garminView" pc="268435816" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="54" parent="globals/garminView" pc="268435825" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="55" parent="globals/garminView" pc="268435831" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="58" parent="globals/garminView" pc="268435852" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="59" parent="globals/garminView" pc="268435862" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="60" parent="globals/garminView" pc="268435872" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="61" parent="globals/garminView" pc="268435901" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="62" parent="globals/garminView" pc="268435946" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="63" parent="globals/garminView" pc="268435963" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="66" parent="globals/garminView" pc="268435992" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="67" parent="globals/garminView" pc="268436000" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="9" lineNum="68" parent="globals/garminView" pc="268436017" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="10" lineNum="19" parent="globals/garminView" pc="268436060" symbol="initialize"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="10" lineNum="20" parent="globals/garminView" pc="268436062" symbol="initialize"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="11" lineNum="23" parent="globals/garminView" pc="268436075" symbol="onUpdate"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="11" lineNum="24" parent="globals/garminView" pc="268436078" symbol="onUpdate"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="11" lineNum="25" parent="globals/garminView" pc="268436091" symbol="onUpdate"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="11" lineNum="26" parent="globals/garminView" pc="268436099" symbol="onUpdate"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="11" lineNum="27" parent="globals/garminView" pc="268436116" symbol="onUpdate"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="11" lineNum="29" parent="globals/garminView" pc="268436146" symbol="onUpdate"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="11" lineNum="30" parent="globals/garminView" pc="268436150" symbol="onUpdate"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="11" lineNum="31" parent="globals/garminView" pc="268436154" symbol="onUpdate"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc" id="11" lineNum="32" parent="globals/garminView" pc="268436174" symbol="onUpdate"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminApp.mc" id="13" lineNum="25" parent="globals/garminApp" pc="268436206" symbol="onSettingsChanged"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminApp.mc" id="13" lineNum="26" parent="globals/garminApp" pc="268436208" symbol="onSettingsChanged"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminApp.mc" id="14" lineNum="20" parent="globals/garminApp" pc="268436220" symbol="getInitialView"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminApp.mc" id="14" lineNum="21" parent="globals/garminApp" pc="268436222" symbol="getInitialView"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminApp.mc" id="15" lineNum="7" parent="globals/garminApp" pc="268436248" symbol="initialize"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/source/garminApp.mc" id="15" lineNum="8" parent="globals/garminApp" pc="268436250" symbol="initialize"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/./bin/gen/006-B4565-00/source/Rez.mcgen" id="17" lineNum="13" parent="globals/Rez/Layouts" pc="268436263" symbol="WatchFace"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/./bin/gen/006-B4565-00/source/Rez.mcgen" id="17" lineNum="14" parent="globals/Rez/Layouts" pc="268436274" symbol="WatchFace"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/./bin/gen/006-B4565-00/source/Rez.mcgen" id="17" lineNum="16" parent="globals/Rez/Layouts" pc="268436298" symbol="WatchFace"/>
+        <entry filename="/Users/hloughrey/Documents/code/personal/garmin/./bin/gen/006-B4565-00/source/Rez.mcgen" id="17" lineNum="18" parent="globals/Rez/Layouts" pc="268436414" symbol="WatchFace"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="6" object="true" symbol="garminApp"/>
+        <entry id="8389683" method="true" symbol="onSettingsChanged"/>
+        <entry id="8392231" symbol="tintColor"/>
+        <entry field="true" id="20" symbol="ColorRed"/>
+        <entry field="true" id="23" symbol="MilitaryFormatTitle"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="11" method="true" symbol="&lt;globals/garminView/&lt;&gt;drawRow&gt;"/>
+        <entry field="true" id="17" symbol="ColorBlue"/>
+        <entry field="true" id="14" symbol="AppName"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
+        <entry field="true" id="8389065" symbol="locY"/>
+        <entry field="true" id="8389064" symbol="locX"/>
+        <entry id="7" object="true" symbol="garminView"/>
+        <entry id="9" symbol="&lt;globals/garminView/&lt;&gt;TYPES&gt;"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389348" symbol="font"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry field="true" id="18" symbol="ColorDarkGray"/>
+        <entry id="4" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="10" method="true" symbol="&lt;globals/garminView/&lt;&gt;drawNote&gt;"/>
+        <entry field="true" id="8389063" symbol="identifier"/>
+        <entry id="8389349" symbol="justification"/>
+        <entry field="true" id="21" symbol="ColorWhite"/>
+        <entry field="true" id="16" symbol="ColorBlack"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="8389068" method="true" symbol="draw"/>
+        <entry field="true" id="13" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8" symbol="&lt;globals/garminView/&lt;&gt;NAMES&gt;"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="15" symbol="BackgroundColorTitle"/>
+        <entry id="8391962" module="true" symbol="Complications"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8390146" module="true" object="true" symbol="Background"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="19" symbol="ColorLightGray"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry field="true" id="8389347" symbol="color"/>
+        <entry field="true" id="22" symbol="ForegroundColorTitle"/>
+        <entry id="12" module="true" symbol="Layouts"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+    </symbolTable>
+    <localVars>
+        <entry endPc="268435582" name="dictionary" stackId="1" startPc="268435549"/>
+        <entry arg="true" endPc="268435625" name="dc" stackId="1" startPc="268435584"/>
+        <entry arg="true" endPc="268435665" name="dc" stackId="1" startPc="268435626"/>
+        <entry arg="true" endPc="268435665" name="y" stackId="2" startPc="268435626"/>
+        <entry arg="true" endPc="268435665" name="text" stackId="3" startPc="268435626"/>
+        <entry arg="true" endPc="268436059" name="dc" stackId="1" startPc="268435666"/>
+        <entry arg="true" endPc="268436059" name="i" stackId="2" startPc="268435666"/>
+        <entry arg="true" endPc="268436059" name="y" stackId="3" startPc="268435666"/>
+        <entry endPc="268436058" name="c" stackId="4" startPc="268435669"/>
+        <entry endPc="268436058" name="err" stackId="5" startPc="268435669"/>
+        <entry endPc="268435736" name="e" stackId="6" startPc="268435722"/>
+        <entry endPc="268436058" name="icon" stackId="7" startPc="268435669"/>
+        <entry endPc="268435991" name="w" stackId="8" startPc="268435852"/>
+        <entry endPc="268435991" name="h" stackId="9" startPc="268435852"/>
+        <entry endPc="268436058" name="v" stackId="10" startPc="268435669"/>
+        <entry arg="true" endPc="268436205" name="dc" stackId="1" startPc="268436075"/>
+        <entry endPc="268436204" name="rowH" stackId="2" startPc="268436078"/>
+        <entry endPc="268436204" name="top" stackId="3" startPc="268436078"/>
+        <entry endPc="268436204" name="i" stackId="4" startPc="268436174"/>
+        <entry arg="true" endPc="268436428" name="dc" stackId="1" startPc="268436263"/>
+    </localVars>
+    <deviceInfo deviceVersion="45fe3cbb0de8ea0a70e12628d2697915f1272301" partNumber="006-B4565-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="MilitaryFormatTitle"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="BackgroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorRed"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorDarkGray"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorWhite"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ForegroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorLightGray"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlue"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlack"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/Background" offset="134" parentId="globals" symbolId="Background" type="class"/>
+        <dataEntry label="globals/garminView" offset="187" parentId="globals" symbolId="garminView" type="class"/>
+        <dataEntry label="globals/Rez" offset="276" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/garminApp" offset="329" parentId="globals" symbolId="garminApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="409" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="444" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="479" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435477" name="getApp" startPc="268435457">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435489" name="&lt;init&gt;" parent="Background" startPc="268435478">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435513" name="&lt;init&gt;" parent="garminView" startPc="268435490">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435533" name="&lt;init&gt;" parent="Rez" startPc="268435514">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435545" name="&lt;init&gt;" parent="garminApp" startPc="268435534">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435583" name="initialize" parent="Background" startPc="268435546">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435625" name="draw" parent="Background" startPc="268435584">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268435665" name="&lt;globals/garminView/&lt;&gt;drawNote&gt;" parent="garminView" startPc="268435626">
+            <param id="dc"/>
+            <param id="y"/>
+            <param id="text"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436059" name="&lt;globals/garminView/&lt;&gt;drawRow&gt;" parent="garminView" startPc="268435666">
+            <param id="dc"/>
+            <param id="i"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436074" name="initialize" parent="garminView" startPc="268436060">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436205" name="onUpdate" parent="garminView" startPc="268436075">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onStart" parent="garminApp">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436219" name="onSettingsChanged" parent="garminApp" startPc="268436206">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436247" name="getInitialView" parent="garminApp" startPc="268436220">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436262" name="initialize" parent="garminApp" startPc="268436248">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onStop" parent="garminApp">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436428" name="WatchFace" parent="Layouts" startPc="268436263">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

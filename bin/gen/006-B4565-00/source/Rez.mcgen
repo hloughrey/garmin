@@ -6,6 +6,11 @@ using Toybox.Graphics as Gfx;
 
 module Rez {
     module Drawables {
+        (:initialized) var IconHeart as ResourceId;
+        (:initialized) var IconSun as ResourceId;
+        (:initialized) var IconArrowUp as ResourceId;
+        (:initialized) var IconArrowDown as ResourceId;
+        (:initialized) var IconBattery as ResourceId;
         (:initialized) var LauncherIcon as ResourceId;
     } // Drawables
 

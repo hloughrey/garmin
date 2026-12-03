@@ -7,7 +7,19 @@
       "Read(//Library/Java/JavaVirtualMachines/**)",
       "Read(//Users/hloughrey/Library/Java/**)",
       "Bash(brew install *)",
-      "Read(//Users/hloughrey/.vscode/**)"
+      "Read(//Users/hloughrey/.vscode/**)",
+      "Bash(monkeyc --version)",
+      "Bash(monkeyc *)",
+      "Bash(openssl pkcs8 *)",
+      "Bash(osascript)",
+      "Bash(python3)",
+      "Bash(/usr/bin/python3 *)",
+      "Bash(screencapture -x -R97,33,755,868 /tmp/sim-watchface.png)",
+      "Read(//tmp/**)",
+      "Bash(screencapture -x /tmp/sim-full.png)",
+      "Bash(sips *)",
+      "Bash(pkill -f \"monkeydo\")",
+      "Bash(monkeydo bin/garmin.prg fr970)"
     ]
   }
 }
