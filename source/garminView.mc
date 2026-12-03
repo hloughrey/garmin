@@ -1,10 +1,13 @@
 import Toybox.Activity;
+import Toybox.Application;
 import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.Math;
+import Toybox.Position;
 import Toybox.System;
 import Toybox.Time;
 import Toybox.Time.Gregorian;
+import Toybox.Weather;
 import Toybox.WatchUi;
 
 // Tactical analogue face: red seconds ring, ranger-green/coyote accents,
@@ -49,6 +52,7 @@ class garminView extends WatchUi.WatchFace {
     private var mSunCacheKey as Number = -1;
     private var mSunriseMoment as Time.Moment?;
     private var mSunsetMoment as Time.Moment?;
+    private var mNextSunriseMoment as Time.Moment?;
 
     function initialize() {
         WatchFace.initialize();
@@ -343,36 +347,25 @@ class garminView extends WatchUi.WatchFace {
     }
 
     private function drawSunComp(dc as Dc) as Void {
+        var now = Time.now();
+        updateSunCache(now);
+
         var timeStr = "--:--";
         var isSunrise = true;
-
-        var info = Activity.getActivityInfo();
-        var loc = (info != null) ? info.currentLocation : null;
-
-        if (loc != null) {
-            var coords = loc.toDegrees();
-            var lat = coords[0];
-            var lon = coords[1];
-            var now = Time.now();
-            updateSunCache(now, lat, lon);
-
-            if (mSunriseMoment != null && mSunsetMoment != null) {
-                var nowVal = now.value();
-                var sr = mSunriseMoment as Time.Moment;
-                var ss = mSunsetMoment as Time.Moment;
-                var nextEvent;
-                if (nowVal < sr.value()) {
-                    nextEvent = sr;
-                } else if (nowVal < ss.value()) {
-                    nextEvent = ss;
-                    isSunrise = false;
-                } else {
-                    nextEvent = computeNextDaySunrise(now, lat, lon);
-                }
-                if (nextEvent != null) {
-                    timeStr = formatClockTime(nextEvent);
-                }
-            }
+        var nowVal = now.value();
+        var sr = mSunriseMoment;
+        var ss = mSunsetMoment;
+        var nextEvent = null;
+        if (sr != null && nowVal < sr.value()) {
+            nextEvent = sr;
+        } else if (ss != null && nowVal < ss.value()) {
+            nextEvent = ss;
+            isSunrise = false;
+        } else {
+            nextEvent = mNextSunriseMoment;
+        }
+        if (nextEvent != null) {
+            timeStr = formatClockTime(nextEvent);
         }
 
         var y = mCY.toNumber();
@@ -435,77 +428,58 @@ class garminView extends WatchUi.WatchFace {
         drawCentered(dc, arrow, left + SUN_GROUP_W - ARROW_PX * 280 / 960, cy);
     }
 
-    // -------- Sun calculations (NOAA approximation) --------
+    // -------- Sun times --------
 
-    private function fmod(a as Decimal, b as Decimal) as Decimal {
-        return a - Math.floor(a / b) * b;
-    }
+    private const LOCATION_KEY = "lastLocation";
+    private const SECONDS_PER_DAY = 86400;
 
-    private function updateSunCache(now as Time.Moment, lat as Double, lon as Double) as Void {
+    // Resolved once per day; retried each update until a location is known.
+    private function updateSunCache(now as Time.Moment) as Void {
         var info = Gregorian.info(now, Time.FORMAT_SHORT);
         var key = info.year * 10000 + (info.month as Number) * 100 + info.day;
         if (key == mSunCacheKey) {
             return;
         }
-        var events = calcSunEvents(info.year, info.month as Number, info.day, lat, lon);
-        if (events != null) {
-            mSunriseMoment = events[0] as Time.Moment;
-            mSunsetMoment = events[1] as Time.Moment;
-            mSunCacheKey = key;
+        var loc = lastKnownLocation();
+        if (loc == null) {
+            return;
         }
+        mSunriseMoment = Weather.getSunrise(loc, now);
+        mSunsetMoment = Weather.getSunset(loc, now);
+        mNextSunriseMoment = Weather.getSunrise(loc, now.add(new Time.Duration(SECONDS_PER_DAY)));
+        mSunCacheKey = key;
     }
 
-    private function computeNextDaySunrise(now as Time.Moment, lat as Double, lon as Double) as Time.Moment? {
-        var tomorrow = now.add(new Time.Duration(86400));
-        var info = Gregorian.info(tomorrow, Time.FORMAT_SHORT);
-        var events = calcSunEvents(info.year, info.month as Number, info.day, lat, lon);
-        if (events != null) {
-            return events[0] as Time.Moment;
+    // A watch face only gets a live fix during an activity, so fall back to the
+    // last GPS position, then the phone-supplied weather location, then the
+    // position persisted from an earlier lookup.
+    private function lastKnownLocation() as Position.Location? {
+        var loc = liveLocation();
+        if (loc != null) {
+            Application.Storage.setValue(LOCATION_KEY, loc.toDegrees());
+            return loc;
         }
-        return null;
-    }
-
-    private function julianDay(year as Number, month as Number, day as Number) as Number {
-        var a = (14 - month) / 12;
-        var y = year + 4800 - a;
-        var m = month + 12 * a - 3;
-        return day + (153 * m + 2) / 5 + 365 * y + y / 4 - y / 100 + y / 400 - 32045;
-    }
-
-    private function calcSunEvents(year as Number, month as Number, day as Number, lat as Double, lon as Double) as Array? {
-        var jdn = julianDay(year, month, day);
-        var n = jdn.toDouble() - 2451545.0 + 0.0008;
-        var jstar = n - lon / 360.0;
-
-        var M = fmod(357.5291d + 0.98560028d * jstar, 360.0d);
-        if (M < 0) { M += 360.0; }
-        var Mrad = M * Math.PI / 180.0;
-        var C = 1.9148 * Math.sin(Mrad) + 0.0200 * Math.sin(2.0 * Mrad) + 0.0003 * Math.sin(3.0 * Mrad);
-        var lambda = fmod(M + C + 180.0 + 102.9372, 360.0d);
-        if (lambda < 0) { lambda += 360.0; }
-        var lambdaRad = lambda * Math.PI / 180.0;
-        var Jtransit = 2451545.0 + jstar + 0.0053 * Math.sin(Mrad) - 0.0069 * Math.sin(2.0 * lambdaRad);
-
-        var sinDelta = Math.sin(lambdaRad) * Math.sin(23.44 * Math.PI / 180.0);
-        var cosDelta = Math.sqrt(1.0 - sinDelta * sinDelta);
-        var latRad = lat * Math.PI / 180.0;
-        var cosOmega = (Math.sin(-0.83 * Math.PI / 180.0) - Math.sin(latRad) * sinDelta) / (Math.cos(latRad) * cosDelta);
-
-        if (cosOmega > 1.0 || cosOmega < -1.0) {
+        var stored = Application.Storage.getValue(LOCATION_KEY) as Array<Double>?;
+        if (stored == null) {
             return null;
         }
+        return new Position.Location({:latitude => stored[0], :longitude => stored[1], :format => :degrees});
+    }
 
-        var omega = Math.acos(cosOmega) * 180.0 / Math.PI;
-        var Jrise = Jtransit - omega / 360.0;
-        var Jset  = Jtransit + omega / 360.0;
-
-        var sunriseUnix = ((Jrise - 2440587.5) * 86400.0).toNumber();
-        var sunsetUnix  = ((Jset  - 2440587.5) * 86400.0).toNumber();
-
-        return [
-            new Time.Moment(sunriseUnix),
-            new Time.Moment(sunsetUnix)
-        ];
+    private function liveLocation() as Position.Location? {
+        var activity = Activity.getActivityInfo();
+        if (activity != null && activity.currentLocation != null) {
+            return activity.currentLocation;
+        }
+        var position = Position.getInfo();
+        if (position.position != null && position.accuracy != Position.QUALITY_NOT_AVAILABLE) {
+            return position.position;
+        }
+        var conditions = Weather.getCurrentConditions();
+        if (conditions != null) {
+            return conditions.observationLocationPosition;
+        }
+        return null;
     }
 
     private function formatClockTime(moment as Time.Moment) as String {
