@@ -16,7 +16,7 @@ class garminView extends WatchUi.WatchFace {
 
     // -------- Palette --------
     private const BG_COLOR   = 0x000000;
-    private const RED        = 0xE00000;
+    private const RED        = 0xB8463E;
     private const BONE       = 0xE8E2D0;
     private const COYOTE     = 0xA8916A;
     private const RANGER     = 0x4B5A3A;

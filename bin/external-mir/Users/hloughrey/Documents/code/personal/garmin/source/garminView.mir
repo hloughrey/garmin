@@ -72,7 +72,7 @@ class garminView extends WatchUi.WatchFace {
     const BG_COLOR = 0x000000;
     [ @file = "/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc"; @line = 19; @position = 18; @symbol_constdef = [RED,19,18,21]; ]
     private
-    const RED = 0xE00000;
+    const RED = 0xB8463E;
     [ @file = "/Users/hloughrey/Documents/code/personal/garmin/source/garminView.mc"; @line = 20; @position = 18; @symbol_constdef = [BONE,20,18,22]; ]
     private
     const BONE = 0xE8E2D0;
